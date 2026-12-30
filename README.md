@@ -18,7 +18,7 @@ I use Python, SQL and interactive dashboards to investigate
 performance trends and translate data into actionable
 business recommendations.
 
-- Google Data Analytics Professional Certificate
+- Professional training through TripleTen
 - Interested in digital media and creator analytics
 - Experienced in API integration and data visualization
 - Open to Data Analyst and Business Intelligence opportunities
@@ -85,9 +85,13 @@ Live results may change as data refreshes.*
 
 ---
 
-## Certification
 
-**Google Data Analytics Professional Certificate**
+
+
+
+## Professional Training
+
+**TripleTen Bootcamp**
 
 ---
 
